@@ -10,7 +10,7 @@ Dominar las herramientas de Linux para diagnosticar y operar sistemas en producc
 |-----|-------------|--------|
 | Procesos y señales | Inspeccionar procesos con ps, top y kill | Completado |
 | [Redes](02-redes/) | Diagnóstico con ss, curl, dig, tcpdump | Completado |
-| Disco y memoria | Investigar I/O, inodos, OOM killer | 🔲 Pendiente |
+| [Disco y memoria](03-disco-y-memoria/) | Investigar I/O, inodos, OOM killer | Completado |
 | systemd y logs | Crear un servicio y analizar con journalctl | 🔲 Pendiente |
 
 ## Qué documentar en cada lab
